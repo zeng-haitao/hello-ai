@@ -28,3 +28,10 @@ java -cp target\classes com.example.hello.App
 ```
 
 预期输出：`Hello World!`
+
+## AI 开发工具
+
+- DeepSeek：用于代码生成与方案对比验证
+- 豆包：用于项目结构解释与文档辅助
+
+后续将使用同一任务分别测试两种工具，依据完成度、正确性、可解释性和成本确定主力工具与备用工具。
