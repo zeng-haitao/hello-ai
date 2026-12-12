@@ -1,0 +1,26 @@
+# Maven 构建产物
+target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# VS Code
+.vscode/
+
+# 日志文件
+*.log
+
+# 本地密钥与敏感配置（2.5 节使用，禁止提交）
+.env
+*.local
+application-local.properties
+application-local.yml
+secrets/
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
